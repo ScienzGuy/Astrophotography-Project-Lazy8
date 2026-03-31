@@ -36,4 +36,5 @@ While primarily a photographic endeavor, the project utilizes the broader "Scien
 * **Jupiter Cluster:** Provides the computational overhead for high-resolution image stacking and archival.
 
 ---
-*Status: In Progress (Commencing Summer Solstice 2026)*
+
+Maintained by Scienz_Guy | 2026
